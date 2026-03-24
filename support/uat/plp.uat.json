@@ -1,0 +1,28 @@
+{
+  "plpDetails": {
+   "plpProductUrl": "/en/direct-ordering/close_to_body-3074457345616756030", 
+    "plpNameProductUrl": "/en/direct-ordering/bras-3074457345616794364",
+    "plpCategoryTitleText": "Close to Body",
+    "nosPlpurl":"/en/direct-ordering/nos/phasedout",
+    "nosPlpCategoryTitleText": "Phased Out"
+  },
+  "addToBag": {
+    "DO": {
+      "productNO": "UM0UM00885416",
+      "product": "UW0UW01203416",
+      "prepackProduct": "FW0FW05224DW5",
+      "prepackUrl": "/en/direct-ordering/search?searchTerm=TH+SIGNATURE+CUPSOLE+SNEAKER",
+      "favouriteUrl": "/en/direct-ordering/favourites",
+      "noStockProduct": "UM0UM00893416"
+    },
+    "FO": {
+      "product": "1387905307990",
+      "prepackProduct": "FW0FW05224YBR"
+    }
+  },
+  "partNumbers": {
+    "partNumbers1": "UW0UW01438611",
+    "partNumbers2": "1657651596784",
+    "partNumbers3": "UW0UW01550004"
+  }
+}

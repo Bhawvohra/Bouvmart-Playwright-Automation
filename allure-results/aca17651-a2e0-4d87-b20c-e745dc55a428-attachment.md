@@ -1,0 +1,46 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - link "Skip to the content" [ref=e2] [cursor=pointer]:
+    - /url: "#MainContent"
+  - generic [ref=e3]:
+    - img [ref=e4]
+    - banner [ref=e6]:
+      - generic [ref=e9]:
+        - heading "bouwmaat-dev" [level=1] [ref=e11]:
+          - link "bouwmaat-dev" [ref=e12] [cursor=pointer]:
+            - /url: /
+            - img "bouwmaat-dev" [ref=e14]
+        - search [ref=e18]:
+          - generic [ref=e19]:
+            - combobox "Search" [ref=e20]
+            - generic [ref=e21] [cursor=pointer]: Search
+            - button "Search" [ref=e22] [cursor=pointer]:
+              - img [ref=e23]
+          - status [ref=e27]
+        - generic [ref=e29]:
+          - link "Log in" [ref=e30] [cursor=pointer]:
+            - /url: https://dev.bouwmaat.nl/customer_authentication/redirect?locale=en&region_country=NL
+            - generic [ref=e31]: Log in
+            - img [ref=e32]
+          - link [ref=e38] [cursor=pointer]:
+            - /url: "#"
+            - img [ref=e39]
+          - link "Open mini cart" [ref=e43] [cursor=pointer]:
+            - /url: /cart
+            - generic [ref=e44]: Open mini cart
+            - img [ref=e46]
+      - navigation [ref=e50]:
+        - list [ref=e51]:
+          - listitem [ref=e52]:
+            - link "Home" [ref=e53] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=e54]:
+            - link "Assortiments" [ref=e55] [cursor=pointer]:
+              - /url: /collections
+              - text: Assortiments
+          - listitem [ref=e57]:
+            - link "Cookie Policy" [ref=e58] [cursor=pointer]:
+              - /url: /pages/cookie-policy
+```
