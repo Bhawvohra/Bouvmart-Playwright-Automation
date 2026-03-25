@@ -1,0 +1,401 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - link "Skip to the content" [ref=e2] [cursor=pointer]:
+    - /url: "#MainContent"
+  - generic [ref=e3]:
+    - img [ref=e4]
+    - banner [ref=e6]:
+      - generic [ref=e9]:
+        - generic [ref=e10]:
+          - link "bouwmaat-dev" [ref=e12] [cursor=pointer]:
+            - /url: /
+            - img "bouwmaat-dev" [ref=e14]
+          - link "Open global menu Menu" [ref=e16] [cursor=pointer]:
+            - /url: "#"
+            - generic [ref=e17]: Open global menu
+            - generic [ref=e18]: Menu
+            - img [ref=e19]
+        - search [ref=e24]:
+          - generic [ref=e25]:
+            - combobox "Search" [ref=e26]
+            - generic [ref=e27] [cursor=pointer]: Search
+            - button "Search" [ref=e28] [cursor=pointer]:
+              - img [ref=e29]
+          - status [ref=e33]
+        - generic [ref=e35]:
+          - link "Log in" [ref=e36] [cursor=pointer]:
+            - /url: https://dev.bouwmaat.nl/customer_authentication/redirect?locale=en&region_country=NL
+            - generic [ref=e37]: Log in
+            - img [ref=e38]
+          - link [ref=e44] [cursor=pointer]:
+            - /url: "#"
+            - img [ref=e45]
+          - link "Open mini cart 1" [ref=e49] [cursor=pointer]:
+            - /url: /cart
+            - generic [ref=e50]: Open mini cart
+            - generic [ref=e51]:
+              - img [ref=e52]
+              - generic [ref=e54]: "1"
+      - navigation [ref=e57]:
+        - list [ref=e58]:
+          - listitem [ref=e59]:
+            - link "Home" [ref=e60] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=e61]:
+            - link "Assortiments" [ref=e62] [cursor=pointer]:
+              - /url: /collections
+              - text: Assortiments
+          - listitem [ref=e64]:
+            - link "Cookie Policy" [ref=e65] [cursor=pointer]:
+              - /url: /pages/cookie-policy
+  - navigation "Breadcrumb" [ref=e69]:
+    - generic [ref=e70]:
+      - link "Home" [ref=e71] [cursor=pointer]:
+        - /url: /
+      - generic [ref=e72]: "|"
+      - button "Show breadcrumb path" [ref=e73] [cursor=pointer]:
+        - generic [ref=e74]: ...
+        - generic [ref=e75]: Show breadcrumb path
+      - generic [ref=e76]: "|"
+      - generic [ref=e78]: Construction size Rubble bag 50x80cm transparent 120
+  - generic [ref=e81]:
+    - generic [ref=e82]: Are you new to Bouwmaat?
+    - link "START HERE →" [ref=e83] [cursor=pointer]:
+      - /url: ""
+  - main [ref=e84]:
+    - generic [ref=e88]:
+      - generic [ref=e89]:
+        - generic:
+          - generic:
+            - generic: DUURZAAM
+            - generic: Meer=Minder
+          - button "Add to wishlist" [ref=e90] [cursor=pointer]:
+            - img [ref=e91]
+        - link "Skip to product information" [ref=e93] [cursor=pointer]:
+          - /url: "#Product-template--19083080040566__main-product"
+        - region "Gallery Viewer" [ref=e94]:
+          - generic [ref=e95]:
+            - generic [ref=e98]:
+              - button "Open media 1 in modal" [ref=e100] [cursor=pointer]:
+                - generic [ref=e101]: Open media 1 in modal
+              - generic:
+                - img
+            - generic [ref=e102]:
+              - generic [ref=e104]:
+                - button "Load image 1 in gallery view" [ref=e107] [cursor=pointer]:
+                  - generic [ref=e108]: Load image 1 in gallery view
+                - button "Load image 2 in gallery view" [ref=e111] [cursor=pointer]:
+                  - generic [ref=e112]: Load image 2 in gallery view
+                - button "Load image 3 in gallery view" [ref=e115] [cursor=pointer]:
+                  - generic [ref=e116]: Load image 3 in gallery view
+                - button "Load image 4 in gallery view" [ref=e119] [cursor=pointer]:
+                  - generic [ref=e120]: Load image 4 in gallery view
+                - button "Load image 5 in gallery view" [ref=e123] [cursor=pointer]:
+                  - generic [ref=e124]: Load image 5 in gallery view
+                - button "Load image 6 in gallery view" [ref=e127] [cursor=pointer]:
+                  - generic [ref=e128]: Load image 6 in gallery view
+              - button "Next slide" [ref=e129] [cursor=pointer]:
+                - generic [ref=e130]: Next slide
+      - generic [ref=e132]:
+        - generic [ref=e133]:
+          - link "Bouwmaat" [ref=e136] [cursor=pointer]:
+            - /url: /collections/vendors?q=Bouwmaat
+          - heading "Construction size Rubble bag 50x80cm transparent 120" [level=1] [ref=e137]
+        - img [ref=e140]:
+          - generic [ref=e142]: A
+          - generic [ref=e144]: G
+          - generic [ref=e146]: D
+        - status [ref=e148]:
+          - generic [ref=e151]:
+            - generic [ref=e152]: Regular price
+            - generic [ref=e153]:
+              - text: € 6,90
+              - generic: €9,99 per m²
+        - status [ref=e156]:
+          - paragraph [ref=e157]: € 5,00 from 25 pieces up
+        - generic [ref=e160] [cursor=pointer]:
+          - generic: Choose Size
+          - generic:
+            - generic: Medium
+          - generic: ›
+          - combobox "Choose Size" [ref=e161]:
+            - option "Small"
+            - option "Medium" [selected]
+            - option "Large"
+        - generic [ref=e165]:
+          - generic [ref=e166]:
+            - generic [ref=e168]:
+              - generic [ref=e169] [cursor=pointer]: Quantity
+              - generic [ref=e170]:
+                - button "Decrease quantity for Construction size Rubble bag 50x80cm transparent 120":
+                  - img
+                  - generic: Decrease quantity for Construction size Rubble bag 50x80cm transparent 120
+                - spinbutton "Quantity" [ref=e171]: "1"
+                - button "Increase quantity for Construction size Rubble bag 50x80cm transparent 120" [ref=e172] [cursor=pointer]:
+                  - img
+                  - generic [ref=e173]: Increase quantity for Construction size Rubble bag 50x80cm transparent 120
+            - generic [ref=e175]:
+              - generic [ref=e176]:
+                - paragraph [ref=e177]: BULK ORDER DISCOUNTS
+                - button "See all options" [ref=e178] [cursor=pointer]:
+                  - text: See all options
+                  - img [ref=e179]
+              - generic [ref=e181] [cursor=pointer]:
+                - radio "25+ pieces € 5/un 28% discount" [ref=e182]
+                - generic [ref=e183]:
+                  - generic [ref=e184]: 25+ pieces
+                  - generic [ref=e185]: € 5/un
+                  - generic [ref=e186]: 28% discount
+              - generic [ref=e187] [cursor=pointer]:
+                - radio "45+ pieces € 4/un 42% discount" [ref=e188]
+                - generic [ref=e189]:
+                  - generic [ref=e190]: 45+ pieces
+                  - generic [ref=e191]: € 4/un
+                  - generic [ref=e192]: 42% discount
+            - generic [ref=e193]:
+              - generic [ref=e194]:
+                - heading "HOW TO GET IT" [level=3] [ref=e195]
+                - generic [ref=e196]:
+                  - link "Change store" [ref=e197] [cursor=pointer]:
+                    - /url: "#"
+                  - img [ref=e198]
+              - generic [ref=e200]:
+                - generic [ref=e201] [cursor=pointer]:
+                  - img [ref=e203]
+                  - generic [ref=e205]:
+                    - paragraph [ref=e206]: Delivery to 0172-423160
+                    - paragraph [ref=e207]:
+                      - generic [ref=e208]: "0"
+                      - text: Unavailable online
+                  - generic [ref=e209]: ›
+                - generic [ref=e210] [cursor=pointer]:
+                  - img [ref=e212]
+                  - generic [ref=e214]:
+                    - paragraph [ref=e215]: Bouwmaat Alkmaar
+                    - paragraph [ref=e216]: Click & Collect available
+                    - paragraph [ref=e217]:
+                      - generic [ref=e218]: "0"
+                      - text: Unailable in store
+                  - generic [ref=e219]: ›
+            - button "Add to cart" [active] [ref=e220] [cursor=pointer]:
+              - generic [ref=e221]: Add to cart
+              - img [ref=e222]
+          - button "Buy it now" [ref=e228] [cursor=pointer]
+      - generic [ref=e230]:
+        - generic [ref=e233]:
+          - button "PRODUCT DETAILS" [expanded] [ref=e234] [cursor=pointer]:
+            - generic [ref=e235]: PRODUCT DETAILS
+          - generic [ref=e236]: Construction size Rubble bag 50x80cm transparent 120 mµ(Variant 2)This transparent Bouwmaat rubble bag is made of very strong plastic, allowing it to handle heavy loads. The rubble bag measures 50 by 80 centimeters and is 120 micrometers (0.12 millimeters) thick. The bag itself weighs 88 grams and has a capacity of 30 liters. A rubble bag is also known as a "construction waste bag."What do you use a rubble bag for?Do you often have a lot of construction waste or debris? Then you know that a garbage bag isn't the solution. They tear easily because they're not actually designed for construction waste. And driving back and forth several times with a trailer full of loose debris isn't the best or most environmentally friendly option. A rubble bag is the solution. These bags are specially designed to carry weight, are tear-resistant, and sharp objects like wood splinters, screws, or nails won't puncture the bag.This for testing purpose as variant change the text is changing or not!
+        - button "WARRANTY AND SUPPORT" [ref=e240] [cursor=pointer]:
+          - generic [ref=e241]: WARRANTY AND SUPPORT
+        - button "SAFETY & HAZARDOUS INFORMATION" [ref=e245] [cursor=pointer]:
+          - generic [ref=e246]: SAFETY & HAZARDOUS INFORMATION
+      - dialog [ref=e247]:
+        - generic [ref=e248]:
+          - heading [level=3] [ref=e249]: Bulk order discounts
+          - button [ref=e250] [cursor=pointer]:
+            - img [ref=e251]
+        - generic [ref=e253]:
+          - generic [ref=e254] [cursor=pointer]:
+            - radio [ref=e255]
+            - generic [ref=e256]:
+              - generic [ref=e257]: 25+ pieces
+              - generic [ref=e258]: € 5 /un
+              - generic [ref=e259]: 28% discount
+          - generic [ref=e260] [cursor=pointer]:
+            - radio [ref=e261]
+            - generic [ref=e262]:
+              - generic [ref=e263]: 45+ pieces
+              - generic [ref=e264]: € 4 /un
+              - generic [ref=e265]: 42% discount
+          - generic [ref=e266] [cursor=pointer]:
+            - radio [ref=e267]
+            - generic [ref=e268]:
+              - generic [ref=e269]: 48+ pieces
+              - generic [ref=e270]: € 3,58 /un
+              - generic [ref=e271]: 48% discount
+        - generic [ref=e272]:
+          - generic [ref=e273]:
+            - generic [ref=e274]:
+              - generic [ref=e275]: Subtotal
+              - generic [ref=e276]: € 0,00
+            - generic [ref=e277]:
+              - generic [ref=e278]:
+                - generic [ref=e279]: Subtotal
+                - generic [ref=e280]: (excl btw)
+              - generic [ref=e282]: € 0,00
+          - generic [ref=e283]:
+            - generic [ref=e285]:
+              - button:
+                - img
+              - spinbutton [ref=e286]: "1"
+              - button [ref=e287] [cursor=pointer]:
+                - img
+            - button [disabled] [ref=e289]:
+              - text: Apply discount
+              - img [ref=e290]
+    - generic [ref=e294]:
+      - generic [ref=e295]:
+        - heading "Services That Support Your Work" [level=2] [ref=e296]
+        - paragraph [ref=e297]: Practical services designed to save time, improve accuracy, and help you work more efficiently.
+      - generic [ref=e298]:
+        - generic [ref=e299]:
+          - generic [ref=e302]:
+            - generic [ref=e303]:
+              - heading "Paint Mixing Service" [level=3] [ref=e304]
+              - paragraph [ref=e305]: Bouwmaat mixes paint in the exact colour and quantity you need, ready to use for your job.
+            - link "Discover More" [ref=e306] [cursor=pointer]:
+              - /url: "#"
+          - generic [ref=e310]:
+            - generic [ref=e311]:
+              - heading "Cutting Service" [level=3] [ref=e312]
+              - paragraph [ref=e313]: Have wood and sheet materials cut to size in the store, saving time and reducing waste on site.
+            - link "Discover More" [ref=e314] [cursor=pointer]:
+              - /url: "#"
+          - generic [ref=e318]:
+            - generic [ref=e319]:
+              - heading "Delivery Service" [level=3] [ref=e320]
+              - paragraph [ref=e321]: Get your materials delivered directly to your jobsite or workshop, when it suits your planning.
+            - link "Discover More" [ref=e322] [cursor=pointer]:
+              - /url: "#"
+        - generic [ref=e324]:
+          - button "‹" [disabled] [ref=e325]
+          - button "›" [ref=e326] [cursor=pointer]
+  - contentinfo [ref=e327]:
+    - generic [ref=e334]:
+      - generic [ref=e335]:
+        - img [ref=e337]
+        - generic [ref=e342]:
+          - generic [ref=e343]: Free shipping
+          - paragraph [ref=e345]: For all orders over $100!
+      - generic [ref=e346]:
+        - img [ref=e348]
+        - generic [ref=e351]:
+          - generic [ref=e352]: +30 1234 56789
+          - paragraph [ref=e354]: support@example.com
+      - generic [ref=e355]:
+        - img [ref=e357]
+        - generic [ref=e363]:
+          - generic [ref=e364]: Free returns
+          - paragraph [ref=e366]: No questions asked
+      - generic [ref=e367]:
+        - img [ref=e369]
+        - generic [ref=e372]:
+          - generic [ref=e373]: TrustScore 4.9
+          - paragraph [ref=e375]:
+            - text: More than 3000
+            - link "Trustpilot reviews" [ref=e376] [cursor=pointer]:
+              - /url: "#"
+    - generic [ref=e382]:
+      - generic [ref=e383]:
+        - img [ref=e385]
+        - generic [ref=e389]:
+          - heading "Our newsletter" [level=2] [ref=e390]
+          - paragraph [ref=e392]: Subscribe to our newsletter and receive special offers
+      - generic [ref=e394]:
+        - generic [ref=e395] [cursor=pointer]: Your email
+        - textbox "Your email" [ref=e396]
+        - button "Subscribe" [ref=e397] [cursor=pointer]
+    - generic [ref=e398]:
+      - generic [ref=e401]:
+        - generic [ref=e403]:
+          - paragraph [ref=e404]:
+            - text: Athens Power Tools Ltd.
+            - text: 5-19 Nelson Parade,
+            - text: Manchester, AB1 2CD
+          - paragraph [ref=e405]:
+            - text: Mon-Fri 8am-5pm
+            - text: GB 123 4567 89
+        - heading "Useful Links" [level=3] [ref=e407]
+        - heading "Popular Categories" [level=3] [ref=e409]
+        - generic [ref=e410]:
+          - heading "Pay Securely" [level=3] [ref=e411]
+          - paragraph [ref=e413]: We take your security and privacy very seriously. We do not keep or store Credit/Debit card details once they have been processed.
+      - generic [ref=e416]:
+        - generic:
+          - list
+      - generic [ref=e419]:
+        - generic [ref=e420]:
+          - text: © 2026,
+          - link "bouwmaat-dev" [ref=e421] [cursor=pointer]:
+            - /url: /
+          - text: "-"
+          - link "Powered by Shopify" [ref=e422] [cursor=pointer]:
+            - /url: https://www.shopify.com?utm_campaign=poweredby&utm_medium=shopify&utm_source=onlinestore
+        - generic [ref=e423]: Payment methods
+    - generic:
+      - dialog "Your cart":
+        - generic [ref=e425]:
+          - generic [ref=e426]:
+            - heading "Your cart (0)" [level=4] [ref=e427]:
+              - text: Your cart
+              - generic [ref=e428]: (0)
+            - button "Close" [ref=e430] [cursor=pointer]: ×
+          - generic [ref=e434]:
+            - link "Construction size Rubble bag 50x80cm transparent 120 Construction size Rubble bag 50x80cm transparent 120" [ref=e436] [cursor=pointer]:
+              - /url: /products/white-cement?variant=43033516212342
+              - img "Construction size Rubble bag 50x80cm transparent 120" [ref=e437]
+              - generic [ref=e438]: Construction size Rubble bag 50x80cm transparent 120
+            - generic [ref=e439]:
+              - heading "Construction size Rubble ba..." [level=3] [ref=e440]:
+                - link "Construction size Rubble ba..." [ref=e441] [cursor=pointer]:
+                  - /url: /products/white-cement?variant=43033516212342
+              - generic [ref=e443]:
+                - term [ref=e444]: "Size:"
+                - definition [ref=e445]: Medium
+              - generic [ref=e446]:
+                - generic [ref=e448]:
+                  - button "− Decrease quantity for Construction size Rubble bag 50x80cm transparent 120":
+                    - text: −
+                    - generic: Decrease quantity for Construction size Rubble bag 50x80cm transparent 120
+                  - generic [ref=e449] [cursor=pointer]: Quantity
+                  - spinbutton "Quantity for Construction size Rubble bag 50x80cm transparent 120" [ref=e450]: "1"
+                  - button "+ Increase quantity for Construction size Rubble bag 50x80cm transparent 120" [ref=e451] [cursor=pointer]:
+                    - text: +
+                    - generic [ref=e452]: Increase quantity for Construction size Rubble bag 50x80cm transparent 120
+                - generic [ref=e454]: € 6,90
+              - paragraph [ref=e456]: € 5,00 from 25 pieces up
+              - alert
+          - generic [ref=e458]:
+            - generic [ref=e459]:
+              - generic [ref=e460]: Subtotal(excl btw)
+              - generic [ref=e461]: € 6,90
+            - generic [ref=e462]:
+              - button "continue to checkout" [ref=e463] [cursor=pointer]:
+                - text: continue to checkout
+                - img [ref=e464]
+              - link "view shopping cart" [ref=e466] [cursor=pointer]:
+                - /url: /cart
+                - text: view shopping cart
+                - img [ref=e467]
+    - generic:
+      - dialog "Open global menu":
+        - generic [ref=e469]:
+          - generic [ref=e470]:
+            - heading "Menu" [level=4] [ref=e471]
+            - button "Close" [ref=e473] [cursor=pointer]: ×
+          - navigation [ref=e475]:
+            - list [ref=e476]:
+              - listitem [ref=e477]:
+                - button "Assortiment" [ref=e478] [cursor=pointer]:
+                  - generic [ref=e479]: Assortiment
+                  - img [ref=e481]
+              - listitem [ref=e483]:
+                - button "Brands" [ref=e484] [cursor=pointer]:
+                  - generic [ref=e485]: Brands
+                  - img [ref=e487]
+              - listitem [ref=e489]:
+                - link "test" [ref=e490] [cursor=pointer]:
+                  - /url: "#"
+                  - generic [ref=e491]: test
+  - dialog "Quick view Close":
+    - generic [ref=e494]:
+      - generic [ref=e495]: Quick view
+      - button "Close" [ref=e497] [cursor=pointer]:
+        - img [ref=e498]
+  - contentinfo
+  - iframe [ref=e503]:
+    
+```

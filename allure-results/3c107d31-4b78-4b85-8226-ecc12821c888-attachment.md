@@ -1,0 +1,625 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic:
+    - generic: TEST
+    - generic [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]:
+          - img [ref=e6]
+          - generic [ref=e7]: Deze website maakt gebruik van cookies
+        - paragraph [ref=e9]:
+          - text: Wij, en derde partijen, gebruiken cookies en soortgelijke technieken om ervoor te zorgen dat onze website goed functioneert, om uw voorkeuren op te slaan, om inzicht te krijgen in bezoekersgedrag, maar ook voor marketing en social media doeleinden (tonen van gepersonaliseerde advertenties). Door op ‘Details tonen’ te klikken, kunt u meer lezen over de cookies die wij gebruiken. Door op ‘Accepteren’ te klikken, gaat u akkoord met het gebruik van alle cookies zoals omschreven in onze
+          - link "cookieverklaring" [ref=e10] [cursor=pointer]:
+            - /url: https://www.bouwmaat.nl/cookies
+          - text: .
+      - generic [ref=e11]:
+        - button "Accepteren" [ref=e13] [cursor=pointer]:
+          - img [ref=e15]
+          - text: Accepteren
+        - button "Alleen noodzakelijk" [ref=e19] [cursor=pointer]:
+          - img [ref=e21]
+          - text: Alleen noodzakelijk
+        - button "Details tonen" [ref=e25] [cursor=pointer]
+  - link "Skip to the content" [ref=e26] [cursor=pointer]:
+    - /url: "#MainContent"
+  - generic [ref=e27]:
+    - img [ref=e28]
+    - banner [ref=e30]:
+      - generic [ref=e33]:
+        - generic [ref=e34]:
+          - heading "bouwmaat-dev" [level=1] [ref=e35]:
+            - link "bouwmaat-dev" [ref=e36] [cursor=pointer]:
+              - /url: /
+              - img "bouwmaat-dev" [ref=e38]
+          - link "Open global menu Menu" [ref=e40] [cursor=pointer]:
+            - /url: "#"
+            - generic [ref=e41]: Open global menu
+            - generic [ref=e42]: Menu
+            - img [ref=e43]
+        - search [ref=e48]:
+          - generic [ref=e49]:
+            - combobox "Search" [ref=e50]
+            - generic [ref=e51] [cursor=pointer]: Search
+            - button "Search" [ref=e52] [cursor=pointer]:
+              - img [ref=e53]
+          - status [ref=e57]
+        - generic [ref=e59]:
+          - link "Log in" [ref=e60] [cursor=pointer]:
+            - /url: https://dev.bouwmaat.nl/customer_authentication/redirect?locale=en&region_country=NL
+            - generic [ref=e61]: Log in
+            - img [ref=e62]
+          - link [ref=e68] [cursor=pointer]:
+            - /url: "#"
+            - img [ref=e69]
+          - link "Open mini cart" [ref=e73] [cursor=pointer]:
+            - /url: /cart
+            - generic [ref=e74]: Open mini cart
+            - img [ref=e76]
+  - main [ref=e78]:
+    - generic [ref=e84]:
+      - generic [ref=e85]:
+        - heading "FIRST VISIT? LET’S GET YOU SET UP." [level=1] [ref=e86]
+        - paragraph [ref=e87]: Check the requirements and join thousands of building pros.
+      - link "Shop Now" [ref=e88] [cursor=pointer]:
+        - /url: "#"
+        - generic [ref=e91]: Shop Now
+    - generic [ref=e96]:
+      - heading "SHOP BY CATEGORY" [level=2] [ref=e98]
+      - generic [ref=e100]:
+        - generic [ref=e102]:
+          - generic [ref=e103]:
+            - img [ref=e105]
+            - paragraph [ref=e106]: Category List
+          - generic [ref=e107]:
+            - img [ref=e109]
+            - paragraph [ref=e110]: Category List
+          - generic [ref=e111]:
+            - img [ref=e113]
+            - paragraph [ref=e114]: Category List
+          - generic [ref=e115]:
+            - img [ref=e117]
+            - paragraph [ref=e118]: Category List
+          - generic [ref=e119]:
+            - img [ref=e121]
+            - paragraph [ref=e122]: Category List
+          - generic [ref=e123]:
+            - img [ref=e125]
+            - paragraph [ref=e126]: Category List
+          - generic [ref=e127]:
+            - img [ref=e129]
+            - paragraph [ref=e130]: Category List
+          - generic [ref=e131]:
+            - img [ref=e133]
+            - paragraph [ref=e134]: Category List
+          - generic [ref=e135]:
+            - img [ref=e137]
+            - paragraph [ref=e138]: Category List
+          - generic [ref=e139]:
+            - img [ref=e141]
+            - paragraph [ref=e142]: Category List
+          - generic [ref=e143]:
+            - img [ref=e145]
+            - paragraph [ref=e146]: Category List
+          - generic [ref=e147]:
+            - img [ref=e149]
+            - paragraph [ref=e150]: Category List
+        - button "Previous" [disabled]:
+          - img
+        - button "Next" [ref=e151]:
+          - img [ref=e152]
+    - generic [ref=e156]:
+      - generic [ref=e157]:
+        - heading "SHOP BY TASK" [level=2] [ref=e158]
+        - paragraph [ref=e159]: We do our best to provide you the best experience ever
+      - generic [ref=e160]:
+        - generic [ref=e162]:
+          - heading "EXTENSION" [level=3] [ref=e164]
+          - link "SHOP NOW" [ref=e165] [cursor=pointer]:
+            - /url: "#"
+            - generic [ref=e168]: SHOP NOW
+        - generic [ref=e170]:
+          - heading "PAINTING" [level=3] [ref=e172]
+          - link "SHOP NOW" [ref=e173] [cursor=pointer]:
+            - /url: "#"
+            - generic [ref=e176]: SHOP NOW
+        - generic [ref=e178]:
+          - heading "PAINTING" [level=3] [ref=e180]
+          - link "SHOP NOW" [ref=e181] [cursor=pointer]:
+            - /url: "#"
+            - generic [ref=e184]: SHOP NOW
+        - generic [ref=e186]:
+          - heading "BATHROOM" [level=3] [ref=e188]
+          - link "SHOP NOW" [ref=e189] [cursor=pointer]:
+            - /url: "#"
+            - generic [ref=e192]: SHOP NOW
+    - generic [ref=e196]:
+      - generic [ref=e198]:
+        - generic [ref=e199]:
+          - heading "BRANDS" [level=3] [ref=e200]
+          - paragraph [ref=e201]: Explore products from trusted brands for professional use.
+        - link "VIEW BRANDS" [ref=e202] [cursor=pointer]:
+          - /url: "#"
+          - generic [ref=e205]: VIEW BRANDS
+      - generic [ref=e207]:
+        - generic [ref=e208]:
+          - heading "PROMOTIONS" [level=3] [ref=e209]
+          - paragraph [ref=e210]: Discover current offers and discounted products for your job.
+        - link "VIEW PROMOTIONS" [ref=e211] [cursor=pointer]:
+          - /url: "#"
+          - generic [ref=e214]: VIEW PROMOTIONS
+      - generic [ref=e216]:
+        - generic [ref=e217]:
+          - heading "RECOMMENDED" [level=3] [ref=e218]
+          - paragraph [ref=e219]: Browse products selected to support your work from start to finish.
+        - link "VIEW SELECTION" [ref=e220] [cursor=pointer]:
+          - /url: "#"
+          - generic [ref=e223]: VIEW SELECTION
+    - generic [ref=e226]:
+      - generic [ref=e227]:
+        - heading "SERVICES THAT SUPPORT YOUR WORK" [level=2] [ref=e228]
+        - paragraph [ref=e229]: Practical services designed to save time, improve accuracy, and help you work more efficiently.
+      - generic [ref=e230]:
+        - generic [ref=e231]:
+          - generic [ref=e234]:
+            - generic [ref=e235]:
+              - heading "Paint Mixing Service" [level=3] [ref=e236]
+              - paragraph [ref=e237]: Bouwmaat mixes paint in the exact colour and quantity you need, ready to use for your job.
+            - link "Discover More" [ref=e238] [cursor=pointer]:
+              - /url: "#"
+          - generic [ref=e242]:
+            - generic [ref=e243]:
+              - heading "Cutting Service" [level=3] [ref=e244]
+              - paragraph [ref=e245]: Have wood and sheet materials cut to size in the store, saving time and reducing waste on site.
+            - link "Discover More" [ref=e246] [cursor=pointer]:
+              - /url: "#"
+          - generic [ref=e250]:
+            - generic [ref=e251]:
+              - heading "Delivery Service" [level=3] [ref=e252]
+              - paragraph [ref=e253]: Get your materials delivered directly to your jobsite or workshop, when it suits your planning.
+            - link "Discover More" [ref=e254] [cursor=pointer]:
+              - /url: "#"
+        - generic [ref=e256]:
+          - button "‹" [disabled] [ref=e257]
+          - button "›" [ref=e258] [cursor=pointer]
+    - generic [ref=e262]:
+      - generic [ref=e263]:
+        - heading "NEED IDEAS OR ADVICE?" [level=3] [ref=e264]
+        - paragraph [ref=e265]: Explore expert tips, how-tos, and insights to help you get the job done right.
+        - link "VIEW ALL ARTICLES" [ref=e266] [cursor=pointer]:
+          - /url: ""
+          - generic [ref=e268]: VIEW ALL ARTICLES
+      - generic [ref=e269]:
+        - generic [ref=e271]:
+          - img "Essential Jobsite Safety Tips" [ref=e273]
+          - generic [ref=e274]:
+            - heading "Essential Jobsite Safety Tips" [level=4] [ref=e275]
+            - paragraph [ref=e276]: Protect yourself and your crew with proven safety practices, proper gear, and smart habits for demanding work environments.
+            - link [ref=e277] [cursor=pointer]:
+              - /url: "#"
+              - img [ref=e281]
+        - generic [ref=e284]:
+          - img "Essential Jobsite Safety Tips" [ref=e286]
+          - generic [ref=e287]:
+            - heading "Essential Jobsite Safety Tips" [level=4] [ref=e288]
+            - paragraph [ref=e289]: Protect yourself and your crew with proven safety practices, proper gear, and smart habits for demanding work environments.
+            - link [ref=e290] [cursor=pointer]:
+              - /url: "#"
+              - img [ref=e294]
+        - generic [ref=e297]:
+          - img "Essential Jobsite Safety Tips" [ref=e299]
+          - generic [ref=e300]:
+            - heading "Essential Jobsite Safety Tips" [level=4] [ref=e301]
+            - paragraph [ref=e302]: Protect yourself and your crew with proven safety practices, proper gear, and smart habits for demanding work environments.
+            - link [ref=e303] [cursor=pointer]:
+              - /url: "#"
+              - img [ref=e307]
+        - generic [ref=e310]:
+          - img "Essential Jobsite Safety Tips" [ref=e312]
+          - generic [ref=e313]:
+            - heading "Essential Jobsite Safety Tips" [level=4] [ref=e314]
+            - paragraph [ref=e315]: Protect yourself and your crew with proven safety practices, proper gear, and smart habits for demanding work environments.
+            - link [ref=e316] [cursor=pointer]:
+              - /url: "#"
+              - img [ref=e320]
+    - generic [ref=e326]:
+      - heading "DISCOUNTED PRODUCTS" [level=2] [ref=e329]
+      - generic [ref=e336]:
+        - generic [ref=e338]:
+          - generic [ref=e341]: Meer=Minder
+          - img [ref=e343] [cursor=pointer]
+          - figure [ref=e345]:
+            - generic [ref=e347]:
+              - generic [ref=e349]:
+                - img "Product Without variant" [ref=e351]
+                - img [ref=e353]
+                - img [ref=e355]
+                - img [ref=e357]
+                - img [ref=e359]
+                - img [ref=e361]
+              - list [ref=e362]:
+                - listitem "Page dot 1" [ref=e363] [cursor=pointer]
+                - listitem "Page dot 2" [ref=e364] [cursor=pointer]
+                - listitem "Page dot 3" [ref=e365] [cursor=pointer]
+                - listitem "Page dot 4" [ref=e366] [cursor=pointer]
+                - listitem "Page dot 5" [ref=e367] [cursor=pointer]
+                - listitem "Page dot 6" [ref=e368] [cursor=pointer]
+          - generic [ref=e369]:
+            - heading "Product Without variant" [level=3] [ref=e370]:
+              - link "Product Without variant" [ref=e371] [cursor=pointer]:
+                - /url: /products/product-without-variant
+            - generic [ref=e373]:
+              - generic [ref=e376] [cursor=pointer]: Online
+              - generic [ref=e379] [cursor=pointer]: In store
+          - generic [ref=e380]:
+            - generic [ref=e381]:
+              - generic [ref=e384]:
+                - generic [ref=e385]: Regular price
+                - generic [ref=e386]:
+                  - text: € 6,00
+                  - generic: €9,99 per m²
+              - paragraph [ref=e387]: € 5,00 from 20 pieces up
+            - button [ref=e392] [cursor=pointer]:
+              - img [ref=e393]
+        - generic [ref=e396]:
+          - generic [ref=e399]: DUURZAAM
+          - img [ref=e401] [cursor=pointer]
+          - figure [ref=e403]:
+            - img "Construction size Rubble bag 60x90cm transparent 150" [ref=e409]
+          - generic [ref=e410]:
+            - button "More options" [ref=e413] [cursor=pointer]:
+              - text: More options
+              - img [ref=e414]
+            - heading "Construction size Rubble ba..." [level=3] [ref=e416]:
+              - link "Construction size Rubble ba..." [ref=e417] [cursor=pointer]:
+                - /url: /products/construction-size-rubble-bag-60x90cm-transparent-150
+            - generic [ref=e419]:
+              - generic [ref=e422] [cursor=pointer]: Online
+              - generic [ref=e425] [cursor=pointer]: In store
+          - generic [ref=e426]:
+            - generic [ref=e430]:
+              - generic [ref=e431]: Regular price
+              - generic [ref=e432]:
+                - text: € 6,00
+                - generic: €9,99 per m²
+            - button [ref=e436] [cursor=pointer]:
+              - img [ref=e437]
+        - generic [ref=e440]:
+          - generic [ref=e443]: Meer=Minder
+          - img [ref=e445] [cursor=pointer]
+          - figure [ref=e447]:
+            - generic [ref=e449]:
+              - generic [ref=e451]:
+                - img "Construction size Rubble bag 40x70cm transparent 110" [ref=e453]
+                - img [ref=e455]
+                - img [ref=e457]
+                - img [ref=e459]
+                - img [ref=e461]
+                - img [ref=e463]
+              - list [ref=e464]:
+                - listitem "Page dot 1" [ref=e465] [cursor=pointer]
+                - listitem "Page dot 2" [ref=e466] [cursor=pointer]
+                - listitem "Page dot 3" [ref=e467] [cursor=pointer]
+                - listitem "Page dot 4" [ref=e468] [cursor=pointer]
+                - listitem "Page dot 5" [ref=e469] [cursor=pointer]
+                - listitem "Page dot 6" [ref=e470] [cursor=pointer]
+          - generic [ref=e471]:
+            - button "More options" [ref=e474] [cursor=pointer]:
+              - text: More options
+              - img [ref=e475]
+            - heading "Construction size Rubble ba..." [level=3] [ref=e477]:
+              - link "Construction size Rubble ba..." [ref=e478] [cursor=pointer]:
+                - /url: /products/construction-size-rubble-bag-40x70cm-transparent-110
+            - generic [ref=e480]:
+              - generic [ref=e483] [cursor=pointer]: Online
+              - generic [ref=e486] [cursor=pointer]: In store
+          - generic [ref=e487]:
+            - generic [ref=e488]:
+              - generic [ref=e491]:
+                - generic [ref=e492]: Regular price
+                - generic [ref=e493]:
+                  - text: € 6,00
+                  - generic: €9,99 per m²
+              - paragraph [ref=e494]: € 5,00 from 20 pieces up
+            - button [ref=e498] [cursor=pointer]:
+              - img [ref=e499]
+        - generic [ref=e502]:
+          - generic [ref=e505]: Meer=Minder
+          - img [ref=e507] [cursor=pointer]
+          - figure [ref=e509]:
+            - generic [ref=e511]:
+              - generic [ref=e513]:
+                - img "Construction size Rubble bag 50x80cm transparent 120" [ref=e515]
+                - img [ref=e517]
+                - img [ref=e519]
+                - img [ref=e521]
+                - img [ref=e523]
+                - img [ref=e525]
+              - list [ref=e526]:
+                - listitem "Page dot 1" [ref=e527] [cursor=pointer]
+                - listitem "Page dot 2" [ref=e528] [cursor=pointer]
+                - listitem "Page dot 3" [ref=e529] [cursor=pointer]
+                - listitem "Page dot 4" [ref=e530] [cursor=pointer]
+                - listitem "Page dot 5" [ref=e531] [cursor=pointer]
+                - listitem "Page dot 6" [ref=e532] [cursor=pointer]
+          - generic [ref=e533]:
+            - button "More options" [ref=e536] [cursor=pointer]:
+              - text: More options
+              - img [ref=e537]
+            - heading "Construction size Rubble ba..." [level=3] [ref=e539]:
+              - link "Construction size Rubble ba..." [ref=e540] [cursor=pointer]:
+                - /url: /products/white-cement
+            - generic [ref=e541]:
+              - generic [ref=e542]:
+                - generic [ref=e545] [cursor=pointer]: Online
+                - generic [ref=e548] [cursor=pointer]: In store
+              - img [ref=e551]:
+                - generic [ref=e553]: A
+                - generic [ref=e555]: G
+                - generic [ref=e557]: B
+          - generic [ref=e558]:
+            - generic [ref=e559]:
+              - generic [ref=e562]:
+                - generic [ref=e563]: Regular price
+                - generic [ref=e564]:
+                  - text: € 6,00
+                  - generic: €9,99 per m²
+              - paragraph [ref=e565]: € 5,00 from 20 pieces up
+            - button [ref=e569] [cursor=pointer]:
+              - img [ref=e570]
+        - generic [ref=e573]:
+          - img [ref=e575] [cursor=pointer]
+          - figure [ref=e577]:
+            - generic [ref=e579]:
+              - generic [ref=e581]:
+                - img [ref=e583]
+                - img [ref=e585]
+              - list [ref=e586]:
+                - listitem [ref=e587] [cursor=pointer]
+                - listitem [ref=e588] [cursor=pointer]
+          - generic [ref=e589]:
+            - button [ref=e592] [cursor=pointer]:
+              - text: More options
+              - img [ref=e593]
+            - heading [level=3] [ref=e595]:
+              - link [ref=e596] [cursor=pointer]:
+                - /url: /products/panel-door
+                - text: Panel Door
+            - generic [ref=e598]:
+              - generic [ref=e601] [cursor=pointer]: Online
+              - generic [ref=e604] [cursor=pointer]: In store
+          - generic [ref=e605]:
+            - generic [ref=e609]:
+              - generic [ref=e610]: Regular price
+              - generic [ref=e611]: € 500,00
+            - button [ref=e615] [cursor=pointer]:
+              - img [ref=e616]
+        - generic [ref=e619]:
+          - img [ref=e621] [cursor=pointer]
+          - figure [ref=e623]:
+            - generic [ref=e625]:
+              - generic [ref=e627]:
+                - img [ref=e629]
+                - img [ref=e631]
+                - img [ref=e633]
+              - list [ref=e634]:
+                - listitem [ref=e635] [cursor=pointer]
+                - listitem [ref=e636] [cursor=pointer]
+                - listitem [ref=e637] [cursor=pointer]
+          - generic [ref=e638]:
+            - button [ref=e641] [cursor=pointer]:
+              - text: More options
+              - img [ref=e642]
+            - heading [level=3] [ref=e644]:
+              - link [ref=e645] [cursor=pointer]:
+                - /url: /products/example-cement-board
+                - text: New cement board
+            - generic [ref=e647]:
+              - generic [ref=e650] [cursor=pointer]: Online
+              - generic [ref=e653] [cursor=pointer]: In store
+          - generic [ref=e654]:
+            - generic [ref=e658]:
+              - generic [ref=e659]: Regular price
+              - generic [ref=e660]: € 43,99
+            - button [ref=e664] [cursor=pointer]:
+              - img [ref=e665]
+        - generic [ref=e668]:
+          - img [ref=e670] [cursor=pointer]
+          - figure [ref=e672]:
+            - img [ref=e678]
+          - generic [ref=e679]:
+            - button [ref=e682] [cursor=pointer]:
+              - text: More options
+              - img [ref=e683]
+            - heading [level=3] [ref=e685]:
+              - link [ref=e686] [cursor=pointer]:
+                - /url: /products/flush-door
+                - text: Flush Door
+            - generic [ref=e688]:
+              - generic [ref=e691] [cursor=pointer]: Online
+              - generic [ref=e694] [cursor=pointer]: In store
+          - generic [ref=e695]:
+            - generic [ref=e699]:
+              - generic [ref=e700]: Regular price
+              - generic [ref=e701]: € 500,00
+            - button [ref=e705] [cursor=pointer]:
+              - img [ref=e706]
+        - generic [ref=e709]:
+          - img [ref=e711] [cursor=pointer]
+          - figure [ref=e713]:
+            - generic [ref=e715]:
+              - generic [ref=e717]:
+                - img [ref=e719]
+                - img [ref=e721]
+                - img [ref=e723]
+                - img [ref=e725]
+              - list [ref=e726]:
+                - listitem [ref=e727] [cursor=pointer]
+                - listitem [ref=e728] [cursor=pointer]
+                - listitem [ref=e729] [cursor=pointer]
+                - listitem [ref=e730] [cursor=pointer]
+          - generic [ref=e731]:
+            - button [ref=e734] [cursor=pointer]:
+              - text: More options
+              - img [ref=e735]
+            - heading [level=3] [ref=e737]:
+              - link [ref=e738] [cursor=pointer]:
+                - /url: /products/fireproof-door
+                - text: Fireproof Door
+            - generic [ref=e740]:
+              - generic [ref=e743] [cursor=pointer]: Online
+              - generic [ref=e746] [cursor=pointer]: In store
+            - generic [ref=e747]:
+              - link [ref=e748] [cursor=pointer]:
+                - /url: /products/fireproof-door?variant=43033519161462
+                - text: Black
+              - link [ref=e749] [cursor=pointer]:
+                - /url: /products/fireproof-door?variant=43202782068854
+                - text: Red
+              - link [ref=e750] [cursor=pointer]:
+                - /url: /products/fireproof-door?variant=43202782101622
+                - text: White
+          - generic [ref=e751]:
+            - generic [ref=e755]:
+              - generic [ref=e756]: Regular price
+              - generic [ref=e757]: € 500,00
+            - button [ref=e761] [cursor=pointer]:
+              - img [ref=e762]
+        - generic [ref=e765]:
+          - img [ref=e767] [cursor=pointer]
+          - figure [ref=e769]:
+            - img [ref=e775]
+          - generic [ref=e776]:
+            - button [ref=e779] [cursor=pointer]:
+              - text: More options
+              - img [ref=e780]
+            - heading [level=3] [ref=e782]:
+              - link [ref=e783] [cursor=pointer]:
+                - /url: /products/dewalt-extreme
+                - text: DeWALT Extreme 2X Cutting D...
+            - generic [ref=e785]:
+              - generic [ref=e788] [cursor=pointer]: Online
+              - generic [ref=e791] [cursor=pointer]: In store
+          - generic [ref=e792]:
+            - generic [ref=e796]:
+              - generic [ref=e797]: Sale price
+              - generic [ref=e798]: € 100,00
+              - generic [ref=e799]:
+                - generic [ref=e800]: Regular price
+                - generic [ref=e801]: € 110,00
+                - generic [ref=e803]: "-9%"
+            - button [ref=e807] [cursor=pointer]:
+              - img [ref=e808]
+    - generic [ref=e813]:
+      - generic [ref=e814]:
+        - img "Delivery in 4-5 working days" [ref=e816]
+        - paragraph [ref=e818]: Delivery in 4-5 working days
+      - generic [ref=e819]:
+        - img "Free Click & Collect in stores" [ref=e821]
+        - paragraph [ref=e823]: Free Click & Collect in stores
+      - generic [ref=e824]:
+        - img "Free shipping & Returns" [ref=e826]
+        - paragraph [ref=e828]: Free shipping & Returns
+  - contentinfo [ref=e829]:
+    - generic [ref=e836]:
+      - generic [ref=e837]:
+        - img [ref=e839]
+        - generic [ref=e844]:
+          - generic [ref=e845]: Free shipping
+          - paragraph [ref=e847]: For all orders over $100!
+      - generic [ref=e848]:
+        - img [ref=e850]
+        - generic [ref=e853]:
+          - generic [ref=e854]: +30 1234 56789
+          - paragraph [ref=e856]: support@example.com
+      - generic [ref=e857]:
+        - img [ref=e859]
+        - generic [ref=e865]:
+          - generic [ref=e866]: Free returns
+          - paragraph [ref=e868]: No questions asked
+      - generic [ref=e869]:
+        - img [ref=e871]
+        - generic [ref=e874]:
+          - generic [ref=e875]: TrustScore 4.9
+          - paragraph [ref=e877]:
+            - text: More than 3000
+            - link "Trustpilot reviews" [ref=e878] [cursor=pointer]:
+              - /url: "#"
+    - generic [ref=e884]:
+      - generic [ref=e885]:
+        - img [ref=e887]
+        - generic [ref=e891]:
+          - heading "Our newsletter" [level=2] [ref=e892]
+          - paragraph [ref=e894]: Subscribe to our newsletter and receive special offers
+      - generic [ref=e896]:
+        - generic [ref=e897] [cursor=pointer]: Your email
+        - textbox "Your email" [ref=e898]
+        - button "Subscribe" [ref=e899] [cursor=pointer]
+    - generic [ref=e900]:
+      - generic [ref=e903]:
+        - generic [ref=e905]:
+          - paragraph [ref=e906]:
+            - text: Athens Power Tools Ltd.
+            - text: 5-19 Nelson Parade,
+            - text: Manchester, AB1 2CD
+          - paragraph [ref=e907]:
+            - text: Mon-Fri 8am-5pm
+            - text: GB 123 4567 89
+        - heading "Useful Links" [level=3] [ref=e909]
+        - heading "Popular Categories" [level=3] [ref=e911]
+        - generic [ref=e912]:
+          - heading "Pay Securely" [level=3] [ref=e913]
+          - paragraph [ref=e915]: We take your security and privacy very seriously. We do not keep or store Credit/Debit card details once they have been processed.
+      - generic [ref=e918]:
+        - generic:
+          - list
+      - generic [ref=e921]:
+        - generic [ref=e922]:
+          - text: © 2026,
+          - link "bouwmaat-dev" [ref=e923] [cursor=pointer]:
+            - /url: /
+          - text: "-"
+          - link "Powered by Shopify" [ref=e924] [cursor=pointer]:
+            - /url: https://www.shopify.com?utm_campaign=poweredby&utm_medium=shopify&utm_source=onlinestore
+        - generic [ref=e925]: Payment methods
+    - generic:
+      - dialog "Your cart":
+        - generic [ref=e927]:
+          - generic [ref=e928]:
+            - heading "Your cart (0)" [level=4] [ref=e929]:
+              - text: Your cart
+              - generic [ref=e930]: (0)
+            - button "Close" [ref=e932] [cursor=pointer]: ×
+          - generic [ref=e935]:
+            - img [ref=e936]
+            - paragraph [ref=e938]: Your cart is empty
+    - generic:
+      - dialog "Open global menu":
+        - generic [ref=e940]:
+          - generic [ref=e941]:
+            - heading "Menu" [level=4] [ref=e942]
+            - button "Close" [ref=e944] [cursor=pointer]: ×
+          - navigation [ref=e946]:
+            - list [ref=e947]:
+              - listitem [ref=e948]:
+                - button "Assortiment" [ref=e949] [cursor=pointer]:
+                  - generic [ref=e950]: Assortiment
+                  - img [ref=e952]
+              - listitem [ref=e954]:
+                - button "Brands" [ref=e955] [cursor=pointer]:
+                  - generic [ref=e956]: Brands
+                  - img [ref=e958]
+              - listitem [ref=e960]:
+                - link "test" [ref=e961] [cursor=pointer]:
+                  - /url: "#"
+                  - generic [ref=e962]: test
+  - dialog "Quick view Close":
+    - generic [ref=e965]:
+      - generic [ref=e966]: Quick view
+      - button "Close" [ref=e968] [cursor=pointer]:
+        - img [ref=e969]
+  - contentinfo
+  - iframe [ref=e974]:
+    
+```

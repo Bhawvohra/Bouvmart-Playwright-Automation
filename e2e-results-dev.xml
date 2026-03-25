@@ -1,12 +1,44 @@
-<testsuites id="" name="" tests="2" failures="0" skipped="0" errors="0" time="22.698275000000002">
-<testsuite name="pdp\pdp.spec.ts" timestamp="2026-03-20T09:59:16.294Z" hostname="Desktop Chrome" tests="2" failures="0" skipped="0" time="19.785" errors="0">
-<testcase name="PDP › should display the images/name/part number/price/size/quantity/product info" classname="pdp\pdp.spec.ts" time="12.97">
+<testsuites id="" name="" tests="1" failures="1" skipped="0" errors="0" time="18.101868">
+<testsuite name="pdp\pdpAddProduct.spec.ts" timestamp="2026-03-24T16:14:40.516Z" hostname="Desktop Chrome" tests="1" failures="1" skipped="0" time="15.506" errors="0">
+<testcase name="PDP opening page › Add product with size selection and by editing the quantity 4" classname="pdp\pdpAddProduct.spec.ts" time="15.506">
+<failure message="pdpAddProduct.spec.ts:31:7 Add product with size selection and by editing the quantity 4" type="FAILURE">
+<![CDATA[  [Desktop Chrome] › pdp\pdpAddProduct.spec.ts:31:7 › PDP opening page › Add product with size selection and by editing the quantity 4 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByText('Added to cart')
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" with timeout 5000ms
+      - waiting for getByText('Added to cart')
+
+
+      48 |
+      49 |   // Assertion
+    > 50 |   await expect(page.getByText('Added to cart')).toBeVisible();
+         |                                                 ^
+      51 |   }
+      52 |   );
+      53 |
+        at C:\Users\BhawnaVohra\OneDrive - Metyis\Documenten\PLaywright\Bouvmart-automation\tests\pdp\pdpAddProduct.spec.ts:50:49
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\pdp-pdpAddProduct-PDP-open-79ffa-d-by-editing-the-quantity-4-Desktop-Chrome\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\pdp-pdpAddProduct-PDP-open-79ffa-d-by-editing-the-quantity-4-Desktop-Chrome\error-context.md
+]]>
+</failure>
 <system-out>
-<![CDATA[CONSTRUCTION SIZE RUBBLE BAG 50X80CM TRANSPARENT 120
+<![CDATA[
+[[ATTACHMENT|test-results\pdp-pdpAddProduct-PDP-open-79ffa-d-by-editing-the-quantity-4-Desktop-Chrome\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\pdp-pdpAddProduct-PDP-open-79ffa-d-by-editing-the-quantity-4-Desktop-Chrome\error-context.md]]
 ]]>
 </system-out>
-</testcase>
-<testcase name="PDP › should display the bulk order discount" classname="pdp\pdp.spec.ts" time="6.815">
 </testcase>
 </testsuite>
 </testsuites>

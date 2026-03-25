@@ -16,6 +16,12 @@ test.describe("PDP", () => {
     const BaseP = new BasePage(page);
     await Login.password_field.isVisible();
     await Login.loginWithCookies(page, passwordPdpUser as string);
+    await page.goto(pdp.pdpDetails.pdpProductWithOptionsUrl);
+    const acceptCookies = page.locator('#CookiebotAccept');
+
+if (await acceptCookies.isVisible().catch(() => false)) {
+  await acceptCookies.click();
+}
     //await BaseP.directOrderingButton.isEnabled();
   });
 
@@ -23,13 +29,10 @@ test.describe("PDP", () => {
     "should display the images/name/part number/price/size/quantity/product info",
     { tag: ["@smoke", "@sanity", "@pdp", "@sit", "@uat"] },
     async ({ page }) => {
-      await page.goto(pdp.pdpDetails.pdpProductWithOptionsUrl);
+      
       const PdpPage = new PDPPage(page);
       const BaseP = new BasePage(page);
-      
-       if (await BaseP.modal.isVisible({ timeout: 3000 }).catch(() => false)) {
-           await BaseP.modalClose.click();
-       }
+
 
       // verify elements
       // if (elements.includes('imageGrid'))
@@ -70,24 +73,38 @@ test.describe("PDP", () => {
 
   
  test(
-    "should display the bulk order discount",
+    "should display the bulk order discount drawer",
     { tag: ["@smoke", "@sanity", "@pdp", "@sit", "@uat"] },
     async ({ page }) => {
+  
+      const BaseP = new BasePage(page);
       const PdpPage = new PDPPage(page);
-      await PdpPage.bulkOrderTextField.isVisible();
-      PdpPage.seeAllOptions.click();
+      
+     
+      await expect(PdpPage.bulkOrderTextField).toBeVisible();
+      await PdpPage.seeAllOptions.click();
+      const applyBtn = page.getByRole('button', { name: 'Apply discount' });
+      await expect(applyBtn).toBeDisabled();
       // wait for drawer
 const drawer = page.locator('.bulk-drawer-content');
 await expect(drawer).toBeVisible();
 
 // select 20+ pieces option
-await page.locator('input[data-min-qty="20"]').check();
+await page.locator('.bulk-tier-radio').nth(3).check();
 
 // assert price
 await expect(drawer).toContainText(/€\s*5/);
-await expect(drawer).toContainText(/€\s*5/);
 
-//test
+
+
+const toast = page.getByText('Bulk discount applied');
+await expect(toast).toBeVisible({ timeout: 2000 });
+await expect(applyBtn).toBeEnabled();
+await applyBtn.click();
+//await expect(drawer).toBeHidden({ timeout: 5000 });
+
+
+
 
 
 }

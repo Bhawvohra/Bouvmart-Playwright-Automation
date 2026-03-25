@@ -16,6 +16,13 @@ test.describe("PDP opening page" , () => {
     const BaseP = new BasePage(page);
     await Login.password_field.isVisible();
     await Login.loginWithCookies(page, passwordPdpUser as string);
+
+     await page.goto(pdp.pdpDetails.pdpProductWithOptionsUrl);
+        const acceptCookies = page.locator('#CookiebotAccept');
+
+if (await acceptCookies.isVisible().catch(() => false)) {
+  await acceptCookies.click();
+}
   
   });
 
@@ -31,7 +38,7 @@ test.describe("PDP opening page" , () => {
 
   // Update quantity
 
-   await PdpPage.quantityField.evaluate((el: HTMLInputElement) => el.value = '4');
+   await PdpPage.quantityField.nth(1).evaluate((el: HTMLInputElement) => el.value = '4');
    
 
   // Add to cart
